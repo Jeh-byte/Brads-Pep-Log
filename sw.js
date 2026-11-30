@@ -1,5 +1,5 @@
 // Offline cache. Bump VERSION whenever any app file changes so phones pick up the update.
-const VERSION = 'brad-pep-log-v3';
+const VERSION = 'brad-pep-log-v4';
 const FILES = [
   './',
   './index.html',
